@@ -79,8 +79,8 @@ def set_done(day, index, widget_key):
 # -------------------------------------
 st.markdown("""
 <style>
-.stApp { background: #aaa; }
-.block-container { max-width: 700px; padding-top: 1.5rem; padding-bottom: 3rem; }
+.stApp { background: #f403fc; }
+.block-container { max-width: 1200px; padding-top: 1.5rem; padding-bottom: 3rem; }
 .hero {
     background: "#eee";
     color: white; padding: 27px 30px; border-radius: 18px;
