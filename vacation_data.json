@@ -1,165 +1,78 @@
 {
     "월요일": [
-        {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-        
-        {
-            "time": "12:00",
-            "activity": "점심 식사",
-            "done": false
-        },
-        
-        {
-            "time": "18:00",
-            "activity": "저녁 식사",
-            "done": false
-        }
+        { "time": "07:30", "activity": "기상 및 세면", "done": false },
+        { "time": "08:00", "activity": "아침 식사", "done": false },
+        { "time": "09:00", "activity": "아침 운동", "done": false },
+        { "time": "10:00", "activity": "독서 또는 영어 공부", "done": false },
+        { "time": "12:00", "activity": "점심 식사", "done": false },
+        { "time": "13:30", "activity": "진로 탐색 및 자격증 공부", "done": false },
+        { "time": "18:00", "activity": "저녁 식사", "done": false },
+        { "time": "19:30", "activity": "취미 활동", "done": false },
+        { "time": "22:30", "activity": "취침 준비", "done": false }
     ],
     "화요일": [
-        {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-        
-        {
-            "time": "12:00",
-            "activity": "점심 식사",
-            "done": false
-        },
-       
-        {
-            "time": "18:00",
-            "activity": "저녁 식사",
-            "done": false
-        }
+        { "time": "07:30", "activity": "기상 및 세면", "done": false },
+        { "time": "08:00", "activity": "아침 식사", "done": false },
+        { "time": "09:00", "activity": "산책 또는 러닝", "done": false },
+        { "time": "10:30", "activity": "학교 생활 기록 정리", "done": false },
+        { "time": "12:00", "activity": "점심 식사", "done": false },
+        { "time": "13:30", "activity": "희망 분야 공부", "done": false },
+        { "time": "18:00", "activity": "저녁 식사", "done": false },
+        { "time": "19:30", "activity": "자기계발 콘텐츠 시청", "done": false },
+        { "time": "22:30", "activity": "취침 준비", "done": false }
     ],
     "수요일": [
-        {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-       
-        {
-            "time": "12:00",
-            "activity": "점심 식사",
-            "done": false
-        },
-       
-        {
-            "time": "18:00",
-            "activity": "저녁 식사",
-            "done": false
-        }
+        { "time": "07:30", "activity": "기상 및 세면", "done": false },
+        { "time": "08:00", "activity": "아침 식사", "done": false },
+        { "time": "09:00", "activity": "근력 운동", "done": false },
+        { "time": "10:30", "activity": "자격증 기출문제 풀이", "done": false },
+        { "time": "12:00", "activity": "점심 식사", "done": false },
+        { "time": "13:30", "activity": "온라인 강의 수강", "done": false },
+        { "time": "18:00", "activity": "저녁 식사", "done": false },
+        { "time": "19:30", "activity": "청소 및 개인 정리", "done": false },
+        { "time": "22:30", "activity": "취침 준비", "done": false }
     ],
     "목요일": [
-        {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-       
-        {
-            "time": "12:00",
-            "activity": "점심 식사",
-            "done": false
-        },
-       
-        {
-            "time": "18:00",
-            "activity": "저녁 식사",
-            "done": false
-        }
+        { "time": "07:30", "activity": "기상 및 세면", "done": false },
+        { "time": "08:00", "activity": "아침 식사", "done": false },
+        { "time": "09:00", "activity": "독서", "done": false },
+        { "time": "10:30", "activity": "포트폴리오 또는 이력서 작성", "done": false },
+        { "time": "12:00", "activity": "점심 식사", "done": false },
+        { "time": "13:30", "activity": "희망 직무 심화 학습", "done": false },
+        { "time": "18:00", "activity": "저녁 식사", "done": false },
+        { "time": "19:30", "activity": "친구 또는 가족과 교류", "done": false },
+        { "time": "22:30", "activity": "취침 준비", "done": false }
     ],
     "금요일": [
-        {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-        
-        {
-            "time": "12:00",
-            "activity": "점심 식사",
-            "done": false
-        },
-       
-        {
-            "time": "18:00",
-            "activity": "저녁 식사",
-            "done": false
-        }
+        { "time": "07:30", "activity": "기상 및 세면", "done": false },
+        { "time": "08:00", "activity": "아침 식사", "done": false },
+        { "time": "09:00", "activity": "아침 운동", "done": false },
+        { "time": "10:30", "activity": "학습 복습 및 주간 정리", "done": false },
+        { "time": "12:00", "activity": "점심 식사", "done": false },
+        { "time": "13:30", "activity": "면접 질문 연습", "done": false },
+        { "time": "18:00", "activity": "저녁 식사", "done": false },
+        { "time": "19:30", "activity": "자유 시간", "done": false },
+        { "time": "22:30", "activity": "취침 준비", "done": false }
     ],
     "토요일": [
-        {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-        
-        {
-            "time": "12:00",
-            "activity": "점심 식사",
-            "done": false
-        },
-       
-        {
-            "time": "18:00",
-            "activity": "저녁 식사",
-            "done": false
-        }
+        { "time": "07:30", "activity": "기상 및 세면", "done": false },
+        { "time": "08:00", "activity": "아침 식사", "done": false },
+        { "time": "09:30", "activity": "야외 활동", "done": false },
+        { "time": "12:00", "activity": "점심 식사", "done": false },
+        { "time": "14:00", "activity": "취미 또는 봉사 활동", "done": false },
+        { "time": "18:00", "activity": "저녁 식사", "done": false },
+        { "time": "19:30", "activity": "휴식과 여가", "done": false },
+        { "time": "23:00", "activity": "취침 준비", "done": false }
     ],
     "일요일": [
-        {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-       
-        {
-            "time": "12:00",
-            "activity": "점심 식사",
-            "done": false
-        },
-       
-        {
-            "time": "18:00",
-            "activity": "저녁 식사",
-            "done": false
-        }
+        { "time": "08:00", "activity": "기상 및 세면", "done": false },
+        { "time": "08:30", "activity": "아침 식사", "done": false },
+        { "time": "10:00", "activity": "한 주 회고", "done": false },
+        { "time": "12:00", "activity": "점심 식사", "done": false },
+        { "time": "13:30", "activity": "다음 주 계획 세우기", "done": false },
+        { "time": "15:00", "activity": "휴식", "done": false },
+        { "time": "18:00", "activity": "저녁 식사", "done": false },
+        { "time": "20:00", "activity": "취침 준비", "done": false },
+        { "time": "23:00", "activity": "취침", "done": false }
     ]
 }
